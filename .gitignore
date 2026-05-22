@@ -4,7 +4,7 @@
 .env.*.local
 
 # ── User Data (generated at runtime) ──────────────────
-data/
+# data/  # 已保留，敏感信息已手动清理
 
 # ── Dependencies ──────────────────────────────────────
 node_modules/
