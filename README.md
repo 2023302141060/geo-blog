@@ -132,6 +132,7 @@ R2_PUBLIC_URL=https://your-custom-domain.com
 AI_API_KEY=your_api_key
 AI_BASE_URL=https://api.openai.com   # 或任意兼容接口
 AI_MODEL=gpt-4o
+#可选择性填写
 
 # ── 应用 ─────────────────────────────────────────────
 APP_URL=http://localhost
@@ -145,18 +146,6 @@ APP_URL=http://localhost
 # 克隆项目
 git clone https://github.com/syyyclover/geo-blog.git
 cd geo-blog
-
-# 创建共享网络（仅首次）
-podman network create geo-net
-
-# 启动 Quartz 笔记容器（如需要）
-podman run -d \
-  --name quartz_note \
-  --network geo-net \
-  -v /path/to/your/notes:/usr/src/app/content \
-  your_quartz_image \
-  npx quartz build --serve --port 8080 --host 0.0.0.0
-
 # 一键启动主服务
 sh start.sh
 ```
